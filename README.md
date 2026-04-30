@@ -2,6 +2,7 @@
 This projects contains API queries created with Postman which demonstrate the use of the app
 
 Website - https://petstore.swagger.io/ 
+
 Important note - The link above contains only the swagger with the example queries since this website doesnt have a UI created!
 
 Tested scopes:
