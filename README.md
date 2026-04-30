@@ -15,7 +15,11 @@ Tested scopes:
 - Update pet
 - Delete pet
 
-Existing Limitations - Swagger Petstore API may return inconsistent responses, Some endpoints may fail despite valid input
+Existing Limitations:
+- Swagger Petstore API may return inconsistent responses
+- Some endpoints may fail despite valid input
+- API does not return sufficient data to verify updated fields directly
+- Validation is partially limited by Swagger Petstore implementation.
 
 How to Run:
 1. Import Postman collection
